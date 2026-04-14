@@ -1,0 +1,25 @@
+# Settings
+
+_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+
+## How to Use
+
+1. Open the League Client settings
+2. Navigate to **Elaina Theme** → **Plugin Settings**
+3. Enable or configure **Settings**
+
+## Settings
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| `Active-dev-button` | `0` | Click counter for developer mode activation (internal). |
+| `Dev-button` | `false` | Whether the developer mode button is visible. |
+| `ElainaTheme-Token` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+| `Summoner-ID` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+| `backup-datastore` | `false` | Enable automatic cloud backup of your settings when closing the client. |
+| `last-backup-time` | `""` | Timestamp of the last successful backup. |
+| `settingsChangenumber` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+
+---
+
+> Source: [`settings.ts`](../blob/main/src/src/plugins/settings.ts)
