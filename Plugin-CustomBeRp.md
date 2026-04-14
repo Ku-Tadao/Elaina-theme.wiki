@@ -1,12 +1,12 @@
 # Custom Be Rp
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Displays custom Blue Essence (BE) and Riot Points (RP) values in the client, replacing the real currency amounts with user-defined numbers.
 
 ## How to Use
 
-1. Open the League Client settings
+1. Open League Client settings
 2. Navigate to **Elaina Theme** → **Plugin Settings**
-3. Enable or configure **Custom Be Rp**
+3. Set **RP Data** and **BE** values to display your desired currency amounts
 
 ## Settings
 
@@ -14,6 +14,10 @@ _No description available. Add a `@wiki` or `@description` tag to the class JSDo
 |---------|---------|-------------|
 | `BE` | `"-69"` | The custom BE number to display. |
 | `RP-data` | `"-69"` | The custom RP number to display. |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

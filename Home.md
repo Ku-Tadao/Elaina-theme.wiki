@@ -23,20 +23,20 @@ Elaina Theme stores all its configuration in the Pengu Loader DataStore. You can
 | Plugin | Description |
 |--------|-------------|
 | [Auto Accept](Plugin-AutoAccept) | Automatically accepts the matchmaking ready check when a game is found, so you don't have to click Accept manually. |
-| [Auto Queue](Plugin-AutoQueue) | _No description yet_ |
-| [Custom Be Rp](Plugin-CustomBeRp) | _No description yet_ |
-| [Custom Status](Plugin-CustomStatus) | _No description yet_ |
-| [Custom Summoner Lv](Plugin-CustomSummonerLv) | _No description yet_ |
-| [Dodge Button](Plugin-DodgeButton) | _No description yet_ |
-| [Force Jung Lane](Plugin-ForceJungLane) | _No description yet_ |
-| [Invite All Friends](Plugin-InviteAllFriends) | _No description yet_ |
-| [Loot Helper](Plugin-LootHelper) | _No description yet_ |
-| [Name Spoofer](Plugin-NameSpoofer) | _No description yet_ |
-| [Offline Mode](Plugin-OfflineMode) | _No description yet_ |
-| [Practice5vs5](Plugin-Practice5vs5) | _No description yet_ |
-| [Settings](Plugin-Settings) | _No description yet_ |
-| [Skip Honor](Plugin-skipHonor) | _No description yet_ |
-| [Theme Preset Settings](Plugin-ThemePresetSettings) | This's just a LL-settings from League Loader, but i change it a little bit for my theme |
+| [Auto Queue](Plugin-AutoQueue) | Automatically re-queues for a new game after the end-of-game screen. Supports configurable delay, ARAM-only mode, and a selectable game mode. Shows a countdown toast notification before starting the queue. |
+| [Custom Be Rp](Plugin-CustomBeRp) | Displays custom Blue Essence (BE) and Riot Points (RP) values in the client, replacing the real currency amounts with user-defined numbers. |
+| [Custom Status](Plugin-CustomStatus) | Sets a custom chat status message that rotates through multiple messages defined in a text file. Supports both server-side status updates (visible to friends) and local-only display. Messages are separated by `(end status)` in the config file. |
+| [Custom Summoner Lv](Plugin-CustomSummonerLv) | Replaces the displayed summoner level on the sidebar and profile page with a custom number. This is a visual-only change and does not affect actual account level. |
+| [Dodge Button](Plugin-DodgeButton) | Adds a "Dodge" button to the champion select screen that lets you leave the lobby without closing the entire client. Uses the internal teambuilder-draft API to cleanly exit champion select. |
+| [Force Jung Lane](Plugin-ForceJungLane) | Forces summoner spell selection during champion select using keyboard shortcuts. Press Alt+J to set Smite+Flash (jungle) or Alt+L to set Heal+Flash (lane). Note: this plugin may no longer work with current client versions. |
+| [Invite All Friends](Plugin-InviteAllFriends) | Adds an "Invite All" button to the lobby that sends invitations to all online friends in a selected friend group. Includes a dropdown to pick which friend group to invite from. |
+| [Loot Helper](Plugin-LootHelper) | Enhances the Hextech Loot inventory with quick-action buttons for opening all chests, disenchanting champion shards into Blue Essence, and a refresh button. Also displays shard counts and total disenchant values next to loot categories. |
+| [Name Spoofer](Plugin-NameSpoofer) | Replaces your displayed summoner name throughout the client with a custom name. Affects the sidebar, profile, chat, lobby, hover cards, scoreboards, and more. This is a local visual change only — other players still see your real name. |
+| [Offline Mode](Plugin-OfflineMode) | Lets you cycle through all chat availability statuses (Online, Mobile, Do Not Disturb, Away, Offline) by clicking the status icon. Persists the selected status even during champion select to prevent the client from auto-changing it. |
+| [Practice5vs5](Plugin-Practice5vs5) | Adds a "5v5 Practice" button to the lobby screen that instantly creates a 5v5 Practice Tool custom game on Summoner's Rift with spectators allowed. |
+| [Settings](Plugin-Settings) | Manages the Elaina Theme settings panel inside the League Client. Adds custom tabs (Theme Settings, Plugin Settings, Backup & Restore, About Us) to the client settings page and handles configuration persistence through the DataStore. |
+| [Skip Honor](Plugin-skipHonor) | Automatically skips the post-game honor voting screen when Auto Queue is enabled. Instantly submits the honor ballot so you go straight back to the lobby without having to manually honor a player. |
+| [Theme Preset Settings](Plugin-ThemePresetSettings) | Adds a quick-access theme menu to the League Client navigation bar (based on League Loader settings). Provides shortcuts to reload the client, open asset and config folders, access theme releases on GitHub, and open the full settings panel. |
 
 ---
 

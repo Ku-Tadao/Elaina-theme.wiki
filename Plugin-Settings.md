@@ -1,6 +1,6 @@
 # Settings
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Manages the Elaina Theme settings panel inside the League Client. Adds custom tabs (Theme Settings, Plugin Settings, Backup & Restore, About Us) to the client settings page and handles configuration persistence through the DataStore.
 
 ## How to Use
 
@@ -19,6 +19,10 @@ _No description available. Add a `@wiki` or `@description` tag to the class JSDo
 | `backup-datastore` | `false` | Enable automatic cloud backup of your settings when closing the client. |
 | `last-backup-time` | `""` | Timestamp of the last successful backup. |
 | `settingsChangenumber` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

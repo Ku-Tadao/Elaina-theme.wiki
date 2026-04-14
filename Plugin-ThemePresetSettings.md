@@ -1,6 +1,6 @@
 # Theme Preset Settings
 
-This's just a LL-settings from League Loader, but i change it a little bit for my theme
+Adds a quick-access theme menu to the League Client navigation bar (based on League Loader settings). Provides shortcuts to reload the client, open asset and config folders, access theme releases on GitHub, and open the full settings panel.
 
 ## How to Use
 
@@ -17,6 +17,7 @@ This's just a LL-settings from League Loader, but i change it a little bit for m
 ## Credits
 
 - **Author**: Nomi
+- **Modified by**: Elaina Da Catto
 
 ---
 

@@ -1,12 +1,16 @@
 # Practice5vs5
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Adds a "5v5 Practice" button to the lobby screen that instantly creates a 5v5 Practice Tool custom game on Summoner's Rift with spectators allowed.
 
 ## How to Use
 
-1. Open the League Client settings
-2. Navigate to **Elaina Theme** → **Plugin Settings**
-3. Enable or configure **Practice5vs5**
+1. Go to the **Play** screen
+2. Click the **5v5 Practice** button that appears next to the game mode tabs
+3. A custom Practice Tool lobby with 5v5 configuration is created automatically
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

@@ -1,6 +1,6 @@
 # Skip Honor
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Automatically skips the post-game honor voting screen when Auto Queue is enabled. Instantly submits the honor ballot so you go straight back to the lobby without having to manually honor a player.
 
 ## How to Use
 
@@ -13,6 +13,10 @@ _No description available. Add a `@wiki` or `@description` tag to the class JSDo
 | Setting | Default | Description |
 |---------|---------|-------------|
 | `Auto-Find-Queue` | `false` | Automatically search for a new game queue. |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

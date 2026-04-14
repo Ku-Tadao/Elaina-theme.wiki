@@ -1,12 +1,12 @@
 # Invite All Friends
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Adds an "Invite All" button to the lobby that sends invitations to all online friends in a selected friend group. Includes a dropdown to pick which friend group to invite from.
 
 ## How to Use
 
-1. Open the League Client settings
-2. Navigate to **Elaina Theme** → **Plugin Settings**
-3. Enable or configure **Invite All Friends**
+1. Create or join a lobby
+2. Use the **friend group dropdown** to select which group to invite
+3. Click **Invite All** to send lobby invitations to all online friends in that group
 
 ## Settings
 
@@ -15,6 +15,10 @@ _No description available. Add a `@wiki` or `@description` tag to the class JSDo
 | `frGroupName` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
 | `friendslist` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
 | `grouplist` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

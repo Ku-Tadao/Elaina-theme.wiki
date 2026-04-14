@@ -1,18 +1,22 @@
 # Custom Summoner Lv
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Replaces the displayed summoner level on the sidebar and profile page with a custom number. This is a visual-only change and does not affect actual account level.
 
 ## How to Use
 
-1. Open the League Client settings
+1. Open League Client settings
 2. Navigate to **Elaina Theme** → **Plugin Settings**
-3. Enable or configure **Custom Summoner Lv**
+3. Set **Custom Summoner Level Number** to your desired display level
 
 ## Settings
 
 | Setting | Default | Description |
 |---------|---------|-------------|
 | `custom-summoner-lv-number` | `"∞"` | The custom summoner level to display. |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 

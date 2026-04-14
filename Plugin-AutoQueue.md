@@ -1,12 +1,14 @@
 # Auto Queue
 
-_No description available. Add a `@wiki` or `@description` tag to the class JSDoc._
+Automatically re-queues for a new game after the end-of-game screen. Supports configurable delay, ARAM-only mode, and a selectable game mode. Shows a countdown toast notification before starting the queue.
 
 ## How to Use
 
-1. Open the League Client settings
+1. Open League Client settings
 2. Navigate to **Elaina Theme** → **Plugin Settings**
-3. Enable or configure **Auto Queue**
+3. Enable **Auto Find Queue** to activate automatic re-queuing
+4. Set the **Create Delay** (in ms) to control how long to wait before re-queuing
+5. Optionally enable **ARAM Only** mode to always queue for ARAM
 
 ## Settings
 
@@ -18,6 +20,10 @@ _No description available. Add a `@wiki` or `@description` tag to the class JSDo
 | `Gamemode` | `450` | Game mode queue ID for auto-queue (e.g., 450 = ARAM). |
 | `aram-only` | `false` | Restrict auto-queue to ARAM mode only. |
 | `queueList` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
+
+## Credits
+
+- **Author**: Elaina Da Catto
 
 ---
 
