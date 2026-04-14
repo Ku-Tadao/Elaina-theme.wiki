@@ -8,14 +8,6 @@ Adds an "Invite All" button to the lobby that sends invitations to all online fr
 2. Use the **friend group dropdown** to select which group to invite
 3. Click **Invite All** to send lobby invitations to all online friends in that group
 
-## Settings
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| `frGroupName` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
-| `friendslist` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
-| `grouplist` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
-
 ## Credits
 
 - **Author**: Elaina Da Catto

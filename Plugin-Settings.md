@@ -14,11 +14,8 @@ Manages the Elaina Theme settings panel inside the League Client. Adds custom ta
 |---------|---------|-------------|
 | `Active-dev-button` | `0` | Click counter for developer mode activation (internal). |
 | `Dev-button` | `false` | Whether the developer mode button is visible. |
-| `ElainaTheme-Token` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
-| `Summoner-ID` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
 | `backup-datastore` | `false` | Enable automatic cloud backup of your settings when closing the client. |
 | `last-backup-time` | `""` | Timestamp of the last successful backup. |
-| `settingsChangenumber` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
 
 ## Credits
 

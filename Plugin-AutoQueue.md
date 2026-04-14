@@ -19,7 +19,6 @@ Automatically re-queues for a new game after the end-of-game screen. Supports co
 | `Find-Delay` | `10000` | Delay before searching for a match in auto-queue (milliseconds). |
 | `Gamemode` | `450` | Game mode queue ID for auto-queue (e.g., 450 = ARAM). |
 | `aram-only` | `false` | Restrict auto-queue to ARAM mode only. |
-| `queueList` | _N/A_ | _Add description in `docs/settings-meta.json`_ |
 
 ## Credits
 

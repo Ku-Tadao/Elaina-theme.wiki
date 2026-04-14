@@ -24,7 +24,7 @@ Automatically accepts the matchmaking ready check when a game is found, so you d
 Automatically re-queues for a new game after the end-of-game screen. Supports configurable delay, ARAM-only mode, and a selectable game mode. Shows a countdown toast notification before starting the queue.
 
 - **Author**: Elaina Da Catto
-- **Settings**: `Auto-Find-Queue`, `Create-Delay`, `Find-Delay`, `Gamemode`, `aram-only`, `queueList`
+- **Settings**: `Auto-Find-Queue`, `Create-Delay`, `Find-Delay`, `Gamemode`, `aram-only`
 
 ---
 
@@ -77,7 +77,6 @@ Forces summoner spell selection during champion select using keyboard shortcuts.
 Adds an "Invite All" button to the lobby that sends invitations to all online friends in a selected friend group. Includes a dropdown to pick which friend group to invite from.
 
 - **Author**: Elaina Da Catto
-- **Settings**: `frGroupName`, `friendslist`, `grouplist`
 
 ---
 
@@ -119,7 +118,7 @@ Adds a "5v5 Practice" button to the lobby screen that instantly creates a 5v5 Pr
 Manages the Elaina Theme settings panel inside the League Client. Adds custom tabs (Theme Settings, Plugin Settings, Backup & Restore, About Us) to the client settings page and handles configuration persistence through the DataStore.
 
 - **Author**: Elaina Da Catto
-- **Settings**: `Active-dev-button`, `Dev-button`, `ElainaTheme-Token`, `Summoner-ID`, `backup-datastore`, `last-backup-time`, `settingsChangenumber`
+- **Settings**: `Active-dev-button`, `Dev-button`, `backup-datastore`, `last-backup-time`
 
 ---
 
