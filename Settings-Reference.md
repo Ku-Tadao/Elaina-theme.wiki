@@ -86,7 +86,7 @@ Toggle custom icons, banners, avatars, and other visual replacements.
 | Setting | Default | Type | Description |
 |---------|---------|------|-------------|
 | `manual-banner-name` | `"Ex: Banner.png"` | string | Manually specify a banner filename to add. |
-| `sync-user-icons` | `true` | boolean | Sync custom user icons across sessions. |
+| `sync-user-icons` | `false` | boolean | Sync custom user icons across sessions. |
 | `Custom-Icon` | `true` | boolean | Use custom summoner icon. |
 | `Custom-Loading-Icon` | `true` | boolean | Use custom loading screen icon. |
 | `Custom-Border` | `true` | boolean | Use custom profile border. |
@@ -149,7 +149,7 @@ Configuration for each Elaina Theme plugin.
 | `Name-Spoofer` | `false` | boolean | Display a custom summoner name (local only). |
 | `Spoof-name` | `"Elaina Da Catto"` | string | The custom summoner name to display. |
 | `Debug-mode` | `false` | boolean | Enable debug logging in the console. |
-| `Dev-mode` | `false` | boolean | Enable developer mode features. |
+| `Dev-mode` | `true` | boolean | Enable developer mode features. |
 | `Active-dev-button` | `0` | number | Click counter for developer mode activation (internal). |
 | `Dev-button` | `false` | boolean | Whether the developer mode button is visible. |
 
